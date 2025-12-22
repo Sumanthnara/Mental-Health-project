@@ -20,7 +20,7 @@ It is strictly an **educational and awareness-based simulator**.
 Users experiencing mental health issues should consult qualified professionals.
 
 ## Tech Stack
-- Programming Language: Python  
+- Programming Language: Java  
 - Interface: Console / Web (based on implementation)  
 - Logic: Rule-based or scenario-based simulation  
 
